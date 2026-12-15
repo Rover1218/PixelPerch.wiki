@@ -1,1 +1,23 @@
-Welcome to the PixelPerch wiki!
+![PixelPerch](https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/film.webp)
+
+PixelPerch puts a small island at the top of your Windows 11 screen: music, search, clipboard, notes, reminders, quick settings and more. If you like, it also replaces the taskbar with a glass dock. It is free, open source, and takes about 5 MB to download.
+
+**[Download the setup](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)** · **[Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726)** · **[What's new](https://github.com/Rover1218/PixelPerch/releases)**
+
+## Start here
+
+1. [[Install it|Install]]
+2. [[Get to know the island|The-Island]]
+3. [[Swap the taskbar for the dock|The-Dock]], if you want to
+
+## Find something
+
+| I want to... | Page |
+|---|---|
+| see every keyboard shortcut | [[Keyboard shortcuts]] |
+| write a reminder or show my Google or Outlook calendar | [[Reminders and calendars]] |
+| keep, convert or preview files | [[Working with files]] |
+| fix something | [[Help and questions]] |
+| know what goes online and where my data is | [[Privacy and data]] |
+| suggest an idea, or see what was decided | [[Ideas and decisions]] |
+| build it or send a change | [[Contributing]] |

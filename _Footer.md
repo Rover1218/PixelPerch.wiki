@@ -1,0 +1,1 @@
+[Download](https://github.com/Rover1218/PixelPerch/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726) · [Report a problem](https://github.com/Rover1218/PixelPerch/issues/new/choose)
