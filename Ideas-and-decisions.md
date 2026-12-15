@@ -4,9 +4,6 @@ Have an idea? [Open an issue](https://github.com/Rover1218/PixelPerch/issues/new
 
 | Idea | Where |
 |---|---|
-| An app's jump list in the dock's right-click menu | [Discussion #101](https://github.com/Rover1218/PixelPerch/discussions/101) |
-| Office, PDF and other files in the Space preview | [#117](https://github.com/Rover1218/PixelPerch/issues/117) |
-| Tray icons on every screen's dock | [#112](https://github.com/Rover1218/PixelPerch/issues/112) |
 | A larger clock on the closed island | [#62](https://github.com/Rover1218/PixelPerch/issues/62) |
 
 ## Waiting for your 👍
@@ -26,3 +23,14 @@ These are built, and are added if enough people want them:
 | A Fences-style desktop organiser | It would have to take over Windows' desktop |
 | One switch to hide every Windows banner | Windows has no documented way to do it |
 | Windows 10 | PixelPerch is built and tested for Windows 11 |
+
+Also declined, to keep PixelPerch small and simple:
+
+- a password for Notes (#125)
+- a widget ecosystem (#126)
+- dots for apps with several windows (#129)
+- a Task View button (#132)
+- moving the island, or CPU and memory on it (#133)
+- app folders on the dock (#134)
+- Windows' own right-click menu (#138)
+- lyrics from NetEase (#141)

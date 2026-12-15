@@ -22,7 +22,15 @@ network joined or left, and a Bluetooth device going away, can too: both are
 off at first, in **Settings, Popups**.
 
 **Colours**: in **Settings, Appearance** there are several sets. "Wallpaper"
-takes its colour from your desktop picture and changes with it.
+takes its colour from your desktop picture and changes with it. **Windows accent
+colour** uses the one you picked in Windows, and **Opacity** sets how much of
+what is behind shows through the island and the dock.
+
+**When nothing is playing**, the closed island can show a clock, a thin line, an
+empty pill, or nothing at all until you point at it (**Hidden**, good for OLED
+screens). That is in **Settings** too.
+
+**Drives** in Widgets open in File Explorer with a click.
 
 *The pictures are drawn by the app itself with made-up content.*
 

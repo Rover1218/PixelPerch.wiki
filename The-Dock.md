@@ -4,7 +4,8 @@ Off at first. Switch it on in **Settings, Taskbar**, and it takes the place of
 Windows' taskbar:
 
 - your pinned apps, running apps, and live previews of their windows
-- tray icons, battery, microphone, and a clock if you want one
+- tray icons (on the main screen or on every one), battery, microphone, and a
+  clock if you want one
 - unread notifications counted on the apps
 - at the bottom, top, left or right, on one screen or all
 - hanging from the edge like the island, or floating
@@ -12,7 +13,7 @@ Windows' taskbar:
 
 Drag apps to reorder them. Drop a file on an app to open it there.
 Right-click the Start button for Windows' quick links menu (as Win+X), and an
-app for **End task** when it is on in Windows' settings. To get
+app for its recent files and tasks, plus **End task** when it is on in Windows' settings. To get
 Windows' own taskbar back, right-click the dock or PixelPerch's tray icon.
 Right-clicking the dock also gives Windows' Task Manager, Settings, Pause
 notch, Restart and Quit,
@@ -34,5 +35,6 @@ All in **Settings, Taskbar**:
 | Volume with the wheel | Scroll anywhere over the dock to turn the volume |
 | Keyboard language | Shown when you have more than one; a click switches |
 | Show desktop | A thin strip at the end of the dock |
+| Tray icons | With more than one screen: on the main one, or on every one |
 | Icon zoom | Icons grow under the pointer |
 | Size, Icon size, Gap from edge | How thick the dock is, how large its icons are, and its distance from the edge |

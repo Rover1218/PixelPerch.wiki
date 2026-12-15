@@ -1,11 +1,13 @@
-You need Windows 11. There are two ways, and both are free. Pick one, not both:
+You need Windows 11. There are two ways: the Microsoft Store, or the setup file here on GitHub,
+which is free and stays free. It is the same app. Pick one, not both:
 only one copy runs at a time, and each has its own settings.
 
 ## From the Microsoft Store
 
 Open [PixelPerch in the Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726)
-and click **Get** or **Install**. Windows shows no warning, and the Store keeps
-it up to date.
+and click the button there. Windows shows no warning, and the Store keeps
+it up to date. The Store version is changing to a one-time price of **1.99 USD**,
+for that convenience. It has the same features and the same updates.
 
 ## With the setup file
 
@@ -48,7 +50,10 @@ settings stay in a `data` folder beside it, and updates replace it where it is.
 
 ## Updates
 
-**From the Microsoft Store:** the Store updates it.
+A new version comes about once a week, when there is something to fix or add.
+
+**From the Microsoft Store:** the Store updates it. This can be a few days later,
+because Microsoft checks each version first.
 
 **With the setup file:** PixelPerch looks for a new version here on GitHub
 every ten minutes. When there is one, an **Update** button shows in the island.

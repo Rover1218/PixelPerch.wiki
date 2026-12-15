@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[New in 1.3.0|New-in-1.3.0]]**
+
 **Using it**
 - [[Install]]
 - [[The Island]]

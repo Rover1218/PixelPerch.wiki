@@ -27,3 +27,6 @@ press **Paste link**: PixelPerch checks it at once and says how many events it
 found. There is no sign-in, and PixelPerch only reads the calendar, every half
 hour. Ten minutes before an event, the island says so; that can be switched
 off on the same page.
+
+Long titles go on below the time, on up to about four lines. An event that
+repeats by week number, by hour, or more often than daily is shown only once.

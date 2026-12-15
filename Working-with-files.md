@@ -32,4 +32,6 @@ with a password, and videos Windows can't play, can't be converted.
 ## Preview with Space
 
 Select a file in Explorer or on the desktop and press **Space**. The arrow keys
-go on to the next file; Space or Esc closes it.
+go on to the next file; Space or Esc closes it. Pictures and text always work;
+other files, such as PDF and Office ones, work when Windows has a preview for
+them.
