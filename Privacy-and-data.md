@@ -5,7 +5,7 @@ files is sent.
 
 | Service | When | What it gets |
 |---|---|---|
-| GitHub | only with the setup file's copy: every ten minutes, with "Look for updates" on | a request for the newest version |
+| GitHub | only with the setup file's copy: every hour, with "Look for updates" on | a request for the newest version |
 | Open-Meteo | in the Widgets tab, once you typed a place | that place |
 | Wallhaven, Picsum, Bing | in the Wallpapers tab, and once a day with "Daily" on | the section you look at |
 | LRCLIB | while music plays, with "Synced lyrics" on (off at first) | the song's title and artist |
@@ -14,6 +14,14 @@ files is sent.
 
 As with any website, these services see your internet address. The whole
 [privacy page](https://github.com/Rover1218/PixelPerch/blob/main/PRIVACY.md) is short, too.
+
+## A backup
+
+A backup: **Settings, Data & about, Export** puts your settings, notes, tasks and
+reminders into one file, and **Restore** brings them back, on another PC too.
+PixelPerch then starts again. What you had before stays in `data\before-restore`.
+Clipboard history, screen time and calendar links aren't in the file. Keep it
+safe: anyone who has it can read the notes in it.
 
 ## Your data
 

@@ -1,4 +1,4 @@
-PixelPerch 1.3.0 came out on 16 December 2026. It is the most stable version so far.
+PixelPerch 1.3.0 came out on 16 December 2026. The newest and most stable version is now [[1.4.0|New-in-1.4.0]].
 [Download it](https://github.com/Rover1218/PixelPerch/releases/tag/v1.3.0) · [All versions](https://github.com/Rover1218/PixelPerch/releases)
 
 ## New

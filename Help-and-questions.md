@@ -12,7 +12,17 @@
 
 **How do I get Windows' taskbar back?** Right-click the dock or PixelPerch's tray icon. If PixelPerch ever stops unexpectedly, the taskbar comes back by itself.
 
-**Does it work on Windows 10?** No, only on Windows 11.
+**Does it work on Windows 10 or ARM?** Yes, since 1.4.0: Windows 10 from version 2004 on, and ARM64 with [a setup of its own](Install).
+
+**"Set up" in the Notifications tab does nothing.** That was a fault in the portable copy up to 1.3.0. Update to 1.4.0 and click **Set up** once more.
+
+**Can it show my Google Calendar?** Yes, in the Calendar tab: see [[Reminders and calendars]].
+
+**How do I take my settings to a new PC?** Settings, Data & about, **Export**, and **Restore** on the new one: see [[Privacy and data]].
+
+**The text is too small.** PixelPerch follows Windows' display scale (Windows Settings, System, Display, Scale), for each screen. The closed clock has a size of its own in **Settings, Appearance**.
+
+**Someone tells me to paste a command into PowerShell.** Don't. PixelPerch never needs that, and such comments are malware. Please tell us, so we can delete them.
 
 ## Still stuck?
 

@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**[[New in 1.3.0|New-in-1.3.0]]**
+**[[New in 1.4.0|New-in-1.4.0]]**
 
 **Using it**
 - [[Install]]

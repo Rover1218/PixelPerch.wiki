@@ -1,18 +1,34 @@
-You need Windows 11. There are two ways: the Microsoft Store, or the setup file here on GitHub,
-which is free and stays free. It is the same app. Pick one, not both:
-only one copy runs at a time, and each has its own settings.
+You need Windows 11, or Windows 10 version 2004 or later. There are two ways: the
+Microsoft Store, or the setup file here on GitHub, which is free and stays free.
+It is the same app. Pick one, not both: only one copy runs at a time, and each
+has its own settings.
+
+| Your PC | What to take |
+|---|---|
+| Windows 11 | the Microsoft Store, or [PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) |
+| Windows 11 on ARM (Snapdragon) | [PixelPerch-Setup-arm64.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup-arm64.exe) |
+| Windows 10, version 2004 or later | the Microsoft Store, or [PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) |
+
+Not sure? Press Win+R and type `winver` for the version. The processor is in
+Windows Settings, System, About.
+
+**On Windows 10** there is no blur behind windows like ours, so the glass is a
+see-through tint, and the fonts and icons are Windows 10's own. Windows 10 and
+ARM64 are new in 1.4.0: please [tell us](https://github.com/Rover1218/PixelPerch/issues)
+what doesn't work there.
 
 ## From the Microsoft Store
 
 Open [PixelPerch in the Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726)
 and click the button there. Windows shows no warning, and the Store keeps
-it up to date. The Store version is changing to a one-time price of **1.99 USD**,
-for that convenience. It has the same features and the same updates.
+it up to date. It costs **1.99 USD** once, for that convenience. It has the same
+features and the same updates.
 
 ## With the setup file
 
 1. Download
    [PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)
+   (on ARM: [PixelPerch-Setup-arm64.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup-arm64.exe))
    and open it.
 2. Windows may say "Windows protected your PC", because the file isn't signed
    with a paid certificate. Click **More info**, then **Run anyway**.
@@ -44,9 +60,11 @@ altogether, as it does with most small unsigned apps.
 ## Portable, without installing
 
 Download
-[PixelPerch-portable-x64.zip](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-portable-x64.zip),
+[PixelPerch-portable-x64.zip](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-portable-x64.zip)
+(on ARM: [PixelPerch-portable-arm64.zip](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-portable-arm64.zip)),
 unzip it anywhere and open `pixelperch.exe` inside. It is the same app: its
 settings stay in a `data` folder beside it, and updates replace it where it is.
+For notifications in the island, click **Set up** in the Notifications tab once.
 
 ## Updates
 
@@ -56,7 +74,7 @@ A new version comes about once a week, when there is something to fix or add.
 because Microsoft checks each version first.
 
 **With the setup file:** PixelPerch looks for a new version here on GitHub
-every ten minutes. When there is one, an **Update** button shows in the island.
+every hour. When there is one, an **Update** button shows in the island.
 One click puts it in place, and your settings stay. Nothing is installed without that click, and only
 updates signed with this project's own key are accepted.
 
